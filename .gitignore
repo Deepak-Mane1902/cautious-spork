@@ -1,5 +1,6 @@
 
 # ==========================================
+<<<<<<< HEAD
 # NODE MODULES
 # ==========================================
 node_modules/
@@ -8,20 +9,48 @@ node_modules/
 # ==========================================
 # ENVIRONMENT VARIABLES - NEVER COMMIT SECRETS
 # ==========================================
+=======
+# NODE.JS / MERN STACK
+# ==========================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+>>>>>>> d9823ad (first commit)
 .env
 .env.*
 !.env.example
 !.env.sample
 
+<<<<<<< HEAD
 # ==========================================
 # BUILD OUTPUT
 # ==========================================
+=======
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Runtime files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Build files
+>>>>>>> d9823ad (first commit)
 dist/
 build/
 .next/
 out/
 coverage/
 
+<<<<<<< HEAD
 # ==========================================
 # LOG FILES
 # ==========================================
@@ -47,10 +76,24 @@ pnpm-debug.log*
 backend/uploads/
 backend/public/uploads/
 uploads/
+=======
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+.eslintcache
+.npm/
+.yarn/
+
+# Uploads and temporary files
+uploads/*
+!uploads/.gitkeep
+>>>>>>> d9823ad (first commit)
 temp/
 tmp/
 
 # ==========================================
+<<<<<<< HEAD
 # DATABASE / LOCAL DATA
 # ==========================================
 *.sqlite
@@ -62,11 +105,50 @@ backups/
 # ==========================================
 # OPERATING SYSTEM FILES
 # ==========================================
+=======
+# FRONTEND
+# ==========================================
+
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# ==========================================
+# BACKEND
+# ==========================================
+
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/temp/
+backend/tmp/
+
+# ==========================================
+# DATABASE
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# CLOUDINARY / STORAGE
+# ==========================================
+
+# Never commit private credentials or keys
+*.pem
+*.key
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+>>>>>>> d9823ad (first commit)
 .DS_Store
 Thumbs.db
 desktop.ini
 
 # ==========================================
+<<<<<<< HEAD
 # EDITORS AND IDE
 # ==========================================
 .vscode/*
@@ -76,23 +158,54 @@ desktop.ini
 *.suo
 *.user
 *.code-workspace
+=======
+# EDITORS
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+*.sublime-workspace
+*.sublime-project
+>>>>>>> d9823ad (first commit)
 
 # ==========================================
 # TESTING
 # ==========================================
+<<<<<<< HEAD
 .nyc_output/
 playwright-report/
+=======
+
+.nyc_output/
+>>>>>>> d9823ad (first commit)
 test-results/
 
 # ==========================================
 # DEPLOYMENT
 # ==========================================
+<<<<<<< HEAD
+=======
+
+>>>>>>> d9823ad (first commit)
 .vercel/
 .netlify/
 
 # ==========================================
+<<<<<<< HEAD
 # OPTIONAL ENVIRONMENT FILES
 # ==========================================
 *.pem
 *.key
 *.crt
+=======
+# MISC
+# ==========================================
+
+*.bak
+*.swp
+*.swo
+*.orig
+>>>>>>> d9823ad (first commit)
