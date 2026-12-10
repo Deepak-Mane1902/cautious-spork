@@ -1,0 +1,98 @@
+
+# ==========================================
+# NODE MODULES
+# ==========================================
+node_modules/
+**/node_modules/
+
+# ==========================================
+# ENVIRONMENT VARIABLES - NEVER COMMIT SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==========================================
+# BUILD OUTPUT
+# ==========================================
+dist/
+build/
+.next/
+out/
+coverage/
+
+# ==========================================
+# LOG FILES
+# ==========================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# CACHE
+# ==========================================
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+.eslintcache
+*.tsbuildinfo
+
+# ==========================================
+# UPLOADS AND USER FILES
+# ==========================================
+backend/uploads/
+backend/public/uploads/
+uploads/
+temp/
+tmp/
+
+# ==========================================
+# DATABASE / LOCAL DATA
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+dump/
+backups/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# EDITORS AND IDE
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.user
+*.code-workspace
+
+# ==========================================
+# TESTING
+# ==========================================
+.nyc_output/
+playwright-report/
+test-results/
+
+# ==========================================
+# DEPLOYMENT
+# ==========================================
+.vercel/
+.netlify/
+
+# ==========================================
+# OPTIONAL ENVIRONMENT FILES
+# ==========================================
+*.pem
+*.key
+*.crt
